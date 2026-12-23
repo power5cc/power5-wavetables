@@ -1,0 +1,1805 @@
+{
+ "format": 1,
+ "prefix": "factory:",
+ "kinds": {
+  "wavetables": {
+   "label": "Wavetables",
+   "packs": [
+    {
+     "id": "originals-255",
+     "name": "255 Originals",
+     "description": "255 original wavetables made by algorithm, 4 to 64 frames of 2048 samples each, in 18 folders from essential waveforms to FM, formants and long morphs.",
+     "credit": "Creative Coding Company, LLC",
+     "license": "MIT",
+     "files": [
+      {
+       "path": "wavetables/01 Essential Waveforms/001 Basic Four - Sine Triangle Saw Square.wav",
+       "name": "001 Basic Four - Sine Triangle Saw Square",
+       "folder": "01 Essential Waveforms",
+       "bytes": 32858,
+       "about": "Four ordered reference frames: sine, triangle, rising sawtooth, 50% square."
+      },
+      {
+       "path": "wavetables/01 Essential Waveforms/002 Basic Four Smooth Morph.wav",
+       "name": "002 Basic Four Smooth Morph",
+       "folder": "01 Essential Waveforms",
+       "bytes": 262234,
+       "about": "Smoothly interpolated sine to triangle to sawtooth to square."
+      },
+      {
+       "path": "wavetables/01 Essential Waveforms/003 Sine to Triangle.wav",
+       "name": "003 Sine to Triangle",
+       "folder": "01 Essential Waveforms",
+       "bytes": 65626,
+       "about": "Gradual addition of alternating odd harmonics."
+      },
+      {
+       "path": "wavetables/01 Essential Waveforms/004 Sine to Saw.wav",
+       "name": "004 Sine to Saw",
+       "folder": "01 Essential Waveforms",
+       "bytes": 131162,
+       "about": "Pure fundamental to all-harmonic sawtooth."
+      },
+      {
+       "path": "wavetables/01 Essential Waveforms/005 Sine to Square.wav",
+       "name": "005 Sine to Square",
+       "folder": "01 Essential Waveforms",
+       "bytes": 131162,
+       "about": "Pure fundamental to odd-harmonic square."
+      },
+      {
+       "path": "wavetables/01 Essential Waveforms/006 Triangle to Square.wav",
+       "name": "006 Triangle to Square",
+       "folder": "01 Essential Waveforms",
+       "bytes": 98394,
+       "about": "Rounded triangle edges become a hard square."
+      },
+      {
+       "path": "wavetables/01 Essential Waveforms/007 Saw to Square.wav",
+       "name": "007 Saw to Square",
+       "folder": "01 Essential Waveforms",
+       "bytes": 98394,
+       "about": "All-harmonic saw blends toward a hollow square."
+      },
+      {
+       "path": "wavetables/01 Essential Waveforms/008 Saw to Reverse Saw.wav",
+       "name": "008 Saw to Reverse Saw",
+       "folder": "01 Essential Waveforms",
+       "bytes": 98394,
+       "about": "Rising saw passes through triangle to falling saw."
+      },
+      {
+       "path": "wavetables/01 Essential Waveforms/009 Sine Tri Octave.wav",
+       "name": "009 Sine Tri Octave",
+       "folder": "01 Essential Waveforms",
+       "bytes": 65626,
+       "about": "Sine, triangle and octave triangle."
+      },
+      {
+       "path": "wavetables/01 Essential Waveforms/010 Rounded Square.wav",
+       "name": "010 Rounded Square",
+       "folder": "01 Essential Waveforms",
+       "bytes": 98394,
+       "about": "Sine progressively saturates into a square."
+      },
+      {
+       "path": "wavetables/01 Essential Waveforms/011 Rounded Saw.wav",
+       "name": "011 Rounded Saw",
+       "folder": "01 Essential Waveforms",
+       "bytes": 98394,
+       "about": "Sawtooth with a smooth harmonic brightness sweep."
+      },
+      {
+       "path": "wavetables/01 Essential Waveforms/012 Raised Cosine to Pulse.wav",
+       "name": "012 Raised Cosine to Pulse",
+       "folder": "01 Essential Waveforms",
+       "bytes": 65626,
+       "about": "Centered cosine morphs to a centered pulse."
+      },
+      {
+       "path": "wavetables/01 Essential Waveforms/013 Half Sine to Rectified Sine.wav",
+       "name": "013 Half Sine to Rectified Sine",
+       "folder": "01 Essential Waveforms",
+       "bytes": 98394,
+       "about": "Half-wave to full-wave rectification."
+      },
+      {
+       "path": "wavetables/01 Essential Waveforms/014 Sine Triangle Square Loop.wav",
+       "name": "014 Sine Triangle Square Loop",
+       "folder": "01 Essential Waveforms",
+       "bytes": 131162,
+       "about": "Three classic shapes and a return toward sine."
+      },
+      {
+       "path": "wavetables/01 Essential Waveforms/015 Four Analog Shapes Softened.wav",
+       "name": "015 Four Analog Shapes Softened",
+       "folder": "01 Essential Waveforms",
+       "bytes": 65626,
+       "about": "Softly saturated versions of four basic waveforms."
+      },
+      {
+       "path": "wavetables/02 Pulse Width and Spacing/016 Square Pulse Width 50 to 5 Percent.wav",
+       "name": "016 Square Pulse Width 50 to 5 Percent",
+       "folder": "02 Pulse Width and Spacing",
+       "bytes": 131162,
+       "about": "Classic pulse-width modulation from square to narrow pulse."
+      },
+      {
+       "path": "wavetables/02 Pulse Width and Spacing/017 Pulse Width Wide to Narrow.wav",
+       "name": "017 Pulse Width Wide to Narrow",
+       "folder": "02 Pulse Width and Spacing",
+       "bytes": 163930,
+       "about": "Wide positive duty through balanced square to narrow duty."
+      },
+      {
+       "path": "wavetables/02 Pulse Width and Spacing/018 Centered Pulse Width.wav",
+       "name": "018 Centered Pulse Width",
+       "folder": "02 Pulse Width and Spacing",
+       "bytes": 131162,
+       "about": "Symmetric pulse-width sweep centered on the cycle origin."
+      },
+      {
+       "path": "wavetables/02 Pulse Width and Spacing/019 Two Pulses Variable Spacing.wav",
+       "name": "019 Two Pulses Variable Spacing",
+       "folder": "02 Pulse Width and Spacing",
+       "bytes": 196698,
+       "about": "Two equal rectangular pulses with progressively changing gap."
+      },
+      {
+       "path": "wavetables/02 Pulse Width and Spacing/020 Two Pulses Variable Width.wav",
+       "name": "020 Two Pulses Variable Width",
+       "folder": "02 Pulse Width and Spacing",
+       "bytes": 131162,
+       "about": "Two rectangular pulses exchange width."
+      },
+      {
+       "path": "wavetables/02 Pulse Width and Spacing/021 Three Pulse Spacing.wav",
+       "name": "021 Three Pulse Spacing",
+       "folder": "02 Pulse Width and Spacing",
+       "bytes": 196698,
+       "about": "Three pulses move from clustered to evenly separated."
+      },
+      {
+       "path": "wavetables/02 Pulse Width and Spacing/022 Four Pulse Cluster.wav",
+       "name": "022 Four Pulse Cluster",
+       "folder": "02 Pulse Width and Spacing",
+       "bytes": 196698,
+       "about": "Four pulses spread out over a cycle."
+      },
+      {
+       "path": "wavetables/02 Pulse Width and Spacing/023 Alternating Narrow Wide.wav",
+       "name": "023 Alternating Narrow Wide",
+       "folder": "02 Pulse Width and Spacing",
+       "bytes": 131162,
+       "about": "Two pulse widths cross in opposite directions."
+      },
+      {
+       "path": "wavetables/02 Pulse Width and Spacing/024 Pulse Amplitude Accent.wav",
+       "name": "024 Pulse Amplitude Accent",
+       "folder": "02 Pulse Width and Spacing",
+       "bytes": 98394,
+       "about": "Three differently accented pulses."
+      },
+      {
+       "path": "wavetables/02 Pulse Width and Spacing/025 Bipolar Pulse Pair.wav",
+       "name": "025 Bipolar Pulse Pair",
+       "folder": "02 Pulse Width and Spacing",
+       "bytes": 131162,
+       "about": "Positive pulse and moving negative pulse."
+      },
+      {
+       "path": "wavetables/02 Pulse Width and Spacing/026 Pulse Train Octave Blend.wav",
+       "name": "026 Pulse Train Octave Blend",
+       "folder": "02 Pulse Width and Spacing",
+       "bytes": 131162,
+       "about": "Single square to double square pulse train."
+      },
+      {
+       "path": "wavetables/02 Pulse Width and Spacing/027 Pulse Train Three to Five.wav",
+       "name": "027 Pulse Train Three to Five",
+       "folder": "02 Pulse Width and Spacing",
+       "bytes": 163930,
+       "about": "Pulse train of three, four and five cycles."
+      },
+      {
+       "path": "wavetables/02 Pulse Width and Spacing/028 Soft Edge PWM.wav",
+       "name": "028 Soft Edge PWM",
+       "folder": "02 Pulse Width and Spacing",
+       "bytes": 131162,
+       "about": "Pulse width varies with rounded comparator edges."
+      },
+      {
+       "path": "wavetables/02 Pulse Width and Spacing/029 Sine Gated Pulse.wav",
+       "name": "029 Sine Gated Pulse",
+       "folder": "02 Pulse Width and Spacing",
+       "bytes": 131162,
+       "about": "Sine segments are polarity-gated by changing pulse width."
+      },
+      {
+       "path": "wavetables/02 Pulse Width and Spacing/030 Pulse Phase Offset.wav",
+       "name": "030 Pulse Phase Offset",
+       "folder": "02 Pulse Width and Spacing",
+       "bytes": 131162,
+       "about": "Two superposed squares create phase-dependent cancellations."
+      },
+      {
+       "path": "wavetables/03 Saw Triangle and Ramps/031 Triangle Symmetry Sweep.wav",
+       "name": "031 Triangle Symmetry Sweep",
+       "folder": "03 Saw Triangle and Ramps",
+       "bytes": 131162,
+       "about": "Triangle apex sweeps from early to late, approaching both saw polarities."
+      },
+      {
+       "path": "wavetables/03 Saw Triangle and Ramps/032 Skewed Triangle.wav",
+       "name": "032 Skewed Triangle",
+       "folder": "03 Saw Triangle and Ramps",
+       "bytes": 98394,
+       "about": "Symmetric triangle leans toward a rising saw."
+      },
+      {
+       "path": "wavetables/03 Saw Triangle and Ramps/033 Double Saw Phase Sweep.wav",
+       "name": "033 Double Saw Phase Sweep",
+       "folder": "03 Saw Triangle and Ramps",
+       "bytes": 131162,
+       "about": "Two saws move from unison toward half-cycle displacement."
+      },
+      {
+       "path": "wavetables/03 Saw Triangle and Ramps/034 Three Saw Stack.wav",
+       "name": "034 Three Saw Stack",
+       "folder": "03 Saw Triangle and Ramps",
+       "bytes": 163930,
+       "about": "Three phase-offset saws create a dense static stack."
+      },
+      {
+       "path": "wavetables/03 Saw Triangle and Ramps/035 Exponential Rising Ramp.wav",
+       "name": "035 Exponential Rising Ramp",
+       "folder": "03 Saw Triangle and Ramps",
+       "bytes": 131162,
+       "about": "Curvature of a rising ramp changes from concave to convex."
+      },
+      {
+       "path": "wavetables/03 Saw Triangle and Ramps/036 Exponential Falling Ramp.wav",
+       "name": "036 Exponential Falling Ramp",
+       "folder": "03 Saw Triangle and Ramps",
+       "bytes": 98394,
+       "about": "Curvature of falling ramp changes over position."
+      },
+      {
+       "path": "wavetables/03 Saw Triangle and Ramps/037 Bent Triangle.wav",
+       "name": "037 Bent Triangle",
+       "folder": "03 Saw Triangle and Ramps",
+       "bytes": 98394,
+       "about": "Triangle sides move between bow-shaped and pointed."
+      },
+      {
+       "path": "wavetables/03 Saw Triangle and Ramps/038 Alternating Ramp Slopes.wav",
+       "name": "038 Alternating Ramp Slopes",
+       "folder": "03 Saw Triangle and Ramps",
+       "bytes": 131162,
+       "about": "Two ramp lobes with variable duty and alternate amplitude."
+      },
+      {
+       "path": "wavetables/03 Saw Triangle and Ramps/039 Trapezoid Width.wav",
+       "name": "039 Trapezoid Width",
+       "folder": "03 Saw Triangle and Ramps",
+       "bytes": 131162,
+       "about": "Triangle develops increasingly flat tops and bottoms."
+      },
+      {
+       "path": "wavetables/03 Saw Triangle and Ramps/040 Ramp and Stair.wav",
+       "name": "040 Ramp and Stair",
+       "folder": "03 Saw Triangle and Ramps",
+       "bytes": 131162,
+       "about": "Saw evolves into stepped ramps."
+      },
+      {
+       "path": "wavetables/03 Saw Triangle and Ramps/041 Double Triangle.wav",
+       "name": "041 Double Triangle",
+       "folder": "03 Saw Triangle and Ramps",
+       "bytes": 98394,
+       "about": "One triangle becomes a two-lobe triangle pattern."
+      },
+      {
+       "path": "wavetables/03 Saw Triangle and Ramps/042 Triangle Notched Center.wav",
+       "name": "042 Triangle Notched Center",
+       "folder": "03 Saw Triangle and Ramps",
+       "bytes": 131162,
+       "about": "A widening notch develops in one triangle lobe."
+      },
+      {
+       "path": "wavetables/03 Saw Triangle and Ramps/043 Ramp Reset Height.wav",
+       "name": "043 Ramp Reset Height",
+       "folder": "03 Saw Triangle and Ramps",
+       "bytes": 131162,
+       "about": "Saw gets a curved amplitude envelope."
+      },
+      {
+       "path": "wavetables/03 Saw Triangle and Ramps/044 Octave Saw Crossfade.wav",
+       "name": "044 Octave Saw Crossfade",
+       "folder": "03 Saw Triangle and Ramps",
+       "bytes": 98394,
+       "about": "Single saw morphs to octave saw."
+      },
+      {
+       "path": "wavetables/03 Saw Triangle and Ramps/045 Saw Harmonic Polarity.wav",
+       "name": "045 Saw Harmonic Polarity",
+       "folder": "03 Saw Triangle and Ramps",
+       "bytes": 131162,
+       "about": "Even harmonics gradually reverse polarity."
+      },
+      {
+       "path": "wavetables/04 Sub and Bass/046 Deep Sub to Saturated Sub.wav",
+       "name": "046 Deep Sub to Saturated Sub",
+       "folder": "04 Sub and Bass",
+       "bytes": 98394,
+       "about": "Clean sine sub grows into a driven low oscillator."
+      },
+      {
+       "path": "wavetables/04 Sub and Bass/047 Sub plus Octave.wav",
+       "name": "047 Sub plus Octave",
+       "folder": "04 Sub and Bass",
+       "bytes": 98394,
+       "about": "Fundamental with rising octave."
+      },
+      {
+       "path": "wavetables/04 Sub and Bass/048 Sub plus Fifth.wav",
+       "name": "048 Sub plus Fifth",
+       "folder": "04 Sub and Bass",
+       "bytes": 98394,
+       "about": "Fundamental with third harmonic."
+      },
+      {
+       "path": "wavetables/04 Sub and Bass/049 Sub to Hollow Reed.wav",
+       "name": "049 Sub to Hollow Reed",
+       "folder": "04 Sub and Bass",
+       "bytes": 131162,
+       "about": "Fundamental-heavy odd harmonic bass."
+      },
+      {
+       "path": "wavetables/04 Sub and Bass/050 Low Triangle Growl.wav",
+       "name": "050 Low Triangle Growl",
+       "folder": "04 Sub and Bass",
+       "bytes": 131162,
+       "about": "Triangle with increasing third harmonic drive."
+      },
+      {
+       "path": "wavetables/04 Sub and Bass/051 Rubber Bass.wav",
+       "name": "051 Rubber Bass",
+       "folder": "04 Sub and Bass",
+       "bytes": 163930,
+       "about": "Phase-warped sine with a rubbery upper harmonic."
+      },
+      {
+       "path": "wavetables/04 Sub and Bass/052 Square Sub Blend.wav",
+       "name": "052 Square Sub Blend",
+       "folder": "04 Sub and Bass",
+       "bytes": 98394,
+       "about": "Sub fundamental with octave square harmonics."
+      },
+      {
+       "path": "wavetables/04 Sub and Bass/053 Reese Phase Bass.wav",
+       "name": "053 Reese Phase Bass",
+       "folder": "04 Sub and Bass",
+       "bytes": 163930,
+       "about": "Low saw with moving phase-separated saws."
+      },
+      {
+       "path": "wavetables/04 Sub and Bass/054 Notched Bass.wav",
+       "name": "054 Notched Bass",
+       "folder": "04 Sub and Bass",
+       "bytes": 163930,
+       "about": "Saw bass with a sweeping harmonic notch."
+      },
+      {
+       "path": "wavetables/04 Sub and Bass/055 Octave Beating Shape.wav",
+       "name": "055 Octave Beating Shape",
+       "folder": "04 Sub and Bass",
+       "bytes": 131162,
+       "about": "Phase sweep between fundamental and octave."
+      },
+      {
+       "path": "wavetables/04 Sub and Bass/056 Three Harmonic Bass.wav",
+       "name": "056 Three Harmonic Bass",
+       "folder": "04 Sub and Bass",
+       "bytes": 98394,
+       "about": "Low octave stack adds two upper octaves."
+      },
+      {
+       "path": "wavetables/04 Sub and Bass/057 Dark Saw Fundamental.wav",
+       "name": "057 Dark Saw Fundamental",
+       "folder": "04 Sub and Bass",
+       "bytes": 131162,
+       "about": "Bass saw with low-pass brightness and reinforced fundamental."
+      },
+      {
+       "path": "wavetables/04 Sub and Bass/058 Sub Pulse Narrowing.wav",
+       "name": "058 Sub Pulse Narrowing",
+       "folder": "04 Sub and Bass",
+       "bytes": 131162,
+       "about": "Sine reinforced with increasingly narrow pulse harmonics."
+      },
+      {
+       "path": "wavetables/04 Sub and Bass/059 Deep Resonant Sweep.wav",
+       "name": "059 Deep Resonant Sweep",
+       "folder": "04 Sub and Bass",
+       "bytes": 163930,
+       "about": "Deep tone with a narrow moving low-harmonic resonance."
+      },
+      {
+       "path": "wavetables/04 Sub and Bass/060 Growling Octaves.wav",
+       "name": "060 Growling Octaves",
+       "folder": "04 Sub and Bass",
+       "bytes": 163930,
+       "about": "Folded sine and octave form an increasingly gritty bass."
+      },
+      {
+       "path": "wavetables/05 Additive Harmonic Sets/061 First Eight Partials.wav",
+       "name": "061 First Eight Partials",
+       "folder": "05 Additive Harmonic Sets",
+       "bytes": 65626,
+       "about": "One additional harmonic appears per frame, first through eighth."
+      },
+      {
+       "path": "wavetables/05 Additive Harmonic Sets/062 Odd Harmonics Ladder.wav",
+       "name": "062 Odd Harmonics Ladder",
+       "folder": "05 Additive Harmonic Sets",
+       "bytes": 131162,
+       "about": "Adds successive odd harmonics."
+      },
+      {
+       "path": "wavetables/05 Additive Harmonic Sets/063 Even Harmonics Ladder.wav",
+       "name": "063 Even Harmonics Ladder",
+       "folder": "05 Additive Harmonic Sets",
+       "bytes": 131162,
+       "about": "Fundamental plus increasing even partials."
+      },
+      {
+       "path": "wavetables/05 Additive Harmonic Sets/064 Prime Harmonics.wav",
+       "name": "064 Prime Harmonics",
+       "folder": "05 Additive Harmonic Sets",
+       "bytes": 163930,
+       "about": "Prime-numbered partials emerge progressively."
+      },
+      {
+       "path": "wavetables/05 Additive Harmonic Sets/065 Powers of Two.wav",
+       "name": "065 Powers of Two",
+       "folder": "05 Additive Harmonic Sets",
+       "bytes": 131162,
+       "about": "Octave-spaced partials expand upward."
+      },
+      {
+       "path": "wavetables/05 Additive Harmonic Sets/066 Fifth Series.wav",
+       "name": "066 Fifth Series",
+       "folder": "05 Additive Harmonic Sets",
+       "bytes": 131162,
+       "about": "Powers of three create a sparse fifth-like series."
+      },
+      {
+       "path": "wavetables/05 Additive Harmonic Sets/067 Fibonacci Partials.wav",
+       "name": "067 Fibonacci Partials",
+       "folder": "05 Additive Harmonic Sets",
+       "bytes": 163930,
+       "about": "Fibonacci-spaced harmonic selection."
+      },
+      {
+       "path": "wavetables/05 Additive Harmonic Sets/068 Harmonic Gravity.wav",
+       "name": "068 Harmonic Gravity",
+       "folder": "05 Additive Harmonic Sets",
+       "bytes": 163930,
+       "about": "Spectral slope shifts from steep to flat."
+      },
+      {
+       "path": "wavetables/05 Additive Harmonic Sets/069 Inharmonic Illusion.wav",
+       "name": "069 Inharmonic Illusion",
+       "folder": "05 Additive Harmonic Sets",
+       "bytes": 163930,
+       "about": "Distant narrow groups of integer partials imply metallic motion."
+      },
+      {
+       "path": "wavetables/05 Additive Harmonic Sets/070 Major Chord Partials.wav",
+       "name": "070 Major Chord Partials",
+       "folder": "05 Additive Harmonic Sets",
+       "bytes": 98394,
+       "about": "Selected overtones imply a major triad."
+      },
+      {
+       "path": "wavetables/05 Additive Harmonic Sets/071 Minor Chord Partials.wav",
+       "name": "071 Minor Chord Partials",
+       "folder": "05 Additive Harmonic Sets",
+       "bytes": 98394,
+       "about": "Selected integer ratios imply a minor triad."
+      },
+      {
+       "path": "wavetables/05 Additive Harmonic Sets/072 Harmonic Comb Three.wav",
+       "name": "072 Harmonic Comb Three",
+       "folder": "05 Additive Harmonic Sets",
+       "bytes": 163930,
+       "about": "Repeating three-partial spectral emphasis moves in phase."
+      },
+      {
+       "path": "wavetables/05 Additive Harmonic Sets/073 Harmonic Comb Five.wav",
+       "name": "073 Harmonic Comb Five",
+       "folder": "05 Additive Harmonic Sets",
+       "bytes": 163930,
+       "about": "Five-partial resonant comb moves over harmonics."
+      },
+      {
+       "path": "wavetables/05 Additive Harmonic Sets/074 Upper Partial Isolator.wav",
+       "name": "074 Upper Partial Isolator",
+       "folder": "05 Additive Harmonic Sets",
+       "bytes": 163930,
+       "about": "Narrow harmonic emphasis slides upward through the first 32."
+      },
+      {
+       "path": "wavetables/05 Additive Harmonic Sets/075 Odd Even Crossfade.wav",
+       "name": "075 Odd Even Crossfade",
+       "folder": "05 Additive Harmonic Sets",
+       "bytes": 131162,
+       "about": "Transition from odd to even harmonic emphasis."
+      },
+      {
+       "path": "wavetables/06 Spectral Filters and Resonance/076 Lowpass Saw Sweep.wav",
+       "name": "076 Lowpass Saw Sweep",
+       "folder": "06 Spectral Filters and Resonance",
+       "bytes": 163930,
+       "about": "Saw harmonic cutoff opens from dark to bright."
+      },
+      {
+       "path": "wavetables/06 Spectral Filters and Resonance/077 Lowpass Square Sweep.wav",
+       "name": "077 Lowpass Square Sweep",
+       "folder": "06 Spectral Filters and Resonance",
+       "bytes": 163930,
+       "about": "Square harmonic cutoff opens."
+      },
+      {
+       "path": "wavetables/06 Spectral Filters and Resonance/078 Highpass Saw Sweep.wav",
+       "name": "078 Highpass Saw Sweep",
+       "folder": "06 Spectral Filters and Resonance",
+       "bytes": 163930,
+       "about": "Increasing rejection of lower saw harmonics."
+      },
+      {
+       "path": "wavetables/06 Spectral Filters and Resonance/079 Bandpass Saw Sweep.wav",
+       "name": "079 Bandpass Saw Sweep",
+       "folder": "06 Spectral Filters and Resonance",
+       "bytes": 163930,
+       "about": "Narrow passband slides up a saw-like spectrum."
+      },
+      {
+       "path": "wavetables/06 Spectral Filters and Resonance/080 Notch Filter Sweep.wav",
+       "name": "080 Notch Filter Sweep",
+       "folder": "06 Spectral Filters and Resonance",
+       "bytes": 163930,
+       "about": "Moving deep notch removes a range of harmonics."
+      },
+      {
+       "path": "wavetables/06 Spectral Filters and Resonance/081 Resonant Lowpass.wav",
+       "name": "081 Resonant Lowpass",
+       "folder": "06 Spectral Filters and Resonance",
+       "bytes": 163930,
+       "about": "A resonance follows the opening lowpass cutoff."
+      },
+      {
+       "path": "wavetables/06 Spectral Filters and Resonance/082 Resonance Width.wav",
+       "name": "082 Resonance Width",
+       "folder": "06 Spectral Filters and Resonance",
+       "bytes": 131162,
+       "about": "Fixed resonant center broadens."
+      },
+      {
+       "path": "wavetables/06 Spectral Filters and Resonance/083 Double Bandpass.wav",
+       "name": "083 Double Bandpass",
+       "folder": "06 Spectral Filters and Resonance",
+       "bytes": 163930,
+       "about": "Two passbands move toward one another."
+      },
+      {
+       "path": "wavetables/06 Spectral Filters and Resonance/084 Spectral Tilt.wav",
+       "name": "084 Spectral Tilt",
+       "folder": "06 Spectral Filters and Resonance",
+       "bytes": 131162,
+       "about": "Broad tonal tilt from dark to bright."
+      },
+      {
+       "path": "wavetables/06 Spectral Filters and Resonance/085 Comb Filter Sweep.wav",
+       "name": "085 Comb Filter Sweep",
+       "folder": "06 Spectral Filters and Resonance",
+       "bytes": 262234,
+       "about": "Harmonic comb spacing changes."
+      },
+      {
+       "path": "wavetables/06 Spectral Filters and Resonance/086 Comb Notches.wav",
+       "name": "086 Comb Notches",
+       "folder": "06 Spectral Filters and Resonance",
+       "bytes": 163930,
+       "about": "Harmonic comb nulls sweep across the spectrum."
+      },
+      {
+       "path": "wavetables/06 Spectral Filters and Resonance/087 High Shelf.wav",
+       "name": "087 High Shelf",
+       "folder": "06 Spectral Filters and Resonance",
+       "bytes": 131162,
+       "about": "Upper harmonics gradually boosted."
+      },
+      {
+       "path": "wavetables/06 Spectral Filters and Resonance/088 Low Shelf.wav",
+       "name": "088 Low Shelf",
+       "folder": "06 Spectral Filters and Resonance",
+       "bytes": 131162,
+       "about": "Low harmonics gradually boosted."
+      },
+      {
+       "path": "wavetables/06 Spectral Filters and Resonance/089 Dual Resonant Peaks.wav",
+       "name": "089 Dual Resonant Peaks",
+       "folder": "06 Spectral Filters and Resonance",
+       "bytes": 163930,
+       "about": "Two parallel resonances sweep upward."
+      },
+      {
+       "path": "wavetables/06 Spectral Filters and Resonance/090 Harmonic Brickwall.wav",
+       "name": "090 Harmonic Brickwall",
+       "folder": "06 Spectral Filters and Resonance",
+       "bytes": 131162,
+       "about": "Hard harmonic cutoff steps from 1 to 32."
+      },
+      {
+       "path": "wavetables/07 Phase Distortion/091 Sine Phase Bend.wav",
+       "name": "091 Sine Phase Bend",
+       "folder": "07 Phase Distortion",
+       "bytes": 131162,
+       "about": "Sine phase power changes from concave to convex."
+      },
+      {
+       "path": "wavetables/07 Phase Distortion/092 Sine Phase Warp.wav",
+       "name": "092 Sine Phase Warp",
+       "folder": "07 Phase Distortion",
+       "bytes": 131162,
+       "about": "Sine phase is displaced by its own fundamental."
+      },
+      {
+       "path": "wavetables/07 Phase Distortion/093 Triangle Phase Warp.wav",
+       "name": "093 Triangle Phase Warp",
+       "folder": "07 Phase Distortion",
+       "bytes": 131162,
+       "about": "Triangle edges move with sinusoidal phase warping."
+      },
+      {
+       "path": "wavetables/07 Phase Distortion/094 Saw Phase Warp.wav",
+       "name": "094 Saw Phase Warp",
+       "folder": "07 Phase Distortion",
+       "bytes": 131162,
+       "about": "Saw phase bends twice per period."
+      },
+      {
+       "path": "wavetables/07 Phase Distortion/095 Square Phase Warp.wav",
+       "name": "095 Square Phase Warp",
+       "folder": "07 Phase Distortion",
+       "bytes": 98394,
+       "about": "Square crossing times are asymmetrically distorted."
+      },
+      {
+       "path": "wavetables/07 Phase Distortion/096 CZ Resonant Saw Shape.wav",
+       "name": "096 CZ Resonant Saw Shape",
+       "folder": "07 Phase Distortion",
+       "bytes": 163930,
+       "about": "Reset sinusoid under decreasing amplitude envelope."
+      },
+      {
+       "path": "wavetables/07 Phase Distortion/097 CZ Resonant Triangle Shape.wav",
+       "name": "097 CZ Resonant Triangle Shape",
+       "folder": "07 Phase Distortion",
+       "bytes": 163930,
+       "about": "Reset resonant carrier under triangle envelope."
+      },
+      {
+       "path": "wavetables/07 Phase Distortion/098 Phase Distortion Midpoint.wav",
+       "name": "098 Phase Distortion Midpoint",
+       "folder": "07 Phase Distortion",
+       "bytes": 163930,
+       "about": "Sine half-cycle partition moves across the period."
+      },
+      {
+       "path": "wavetables/07 Phase Distortion/099 Phase Split Saw.wav",
+       "name": "099 Phase Split Saw",
+       "folder": "07 Phase Distortion",
+       "bytes": 131162,
+       "about": "Saw phase split changes the slope on both sides."
+      },
+      {
+       "path": "wavetables/07 Phase Distortion/100 Phase Squeeze.wav",
+       "name": "100 Phase Squeeze",
+       "folder": "07 Phase Distortion",
+       "bytes": 163930,
+       "about": "Triple sinusoidal phase compression."
+      },
+      {
+       "path": "wavetables/07 Phase Distortion/101 Allpass Phase Sweep.wav",
+       "name": "101 Allpass Phase Sweep",
+       "folder": "07 Phase Distortion",
+       "bytes": 163930,
+       "about": "Saw amplitude spectrum retained while harmonic phase shifts."
+      },
+      {
+       "path": "wavetables/07 Phase Distortion/102 Odd Phase Shift.wav",
+       "name": "102 Odd Phase Shift",
+       "folder": "07 Phase Distortion",
+       "bytes": 131162,
+       "about": "Phase of alternating odd harmonics rotates."
+      },
+      {
+       "path": "wavetables/07 Phase Distortion/103 Harmonic Phase Twist.wav",
+       "name": "103 Harmonic Phase Twist",
+       "folder": "07 Phase Distortion",
+       "bytes": 163930,
+       "about": "Octave-dependent spectral phase rotation."
+      },
+      {
+       "path": "wavetables/07 Phase Distortion/104 Phase Stair.wav",
+       "name": "104 Phase Stair",
+       "folder": "07 Phase Distortion",
+       "bytes": 163930,
+       "about": "Sine phase gradually quantized into stair steps."
+      },
+      {
+       "path": "wavetables/07 Phase Distortion/105 Nested Phase Bend.wav",
+       "name": "105 Nested Phase Bend",
+       "folder": "07 Phase Distortion",
+       "bytes": 262234,
+       "about": "Two nested phase modulation bends."
+      },
+      {
+       "path": "wavetables/08 FM and Phase Modulation/106 FM 1 to 1 Brass.wav",
+       "name": "106 FM 1 to 1 Brass",
+       "folder": "08 FM and Phase Modulation",
+       "bytes": 163930,
+       "about": "Classic equal-ratio brass-like phase modulation. Index increases."
+      },
+      {
+       "path": "wavetables/08 FM and Phase Modulation/107 FM 1 to 2 Reed.wav",
+       "name": "107 FM 1 to 2 Reed",
+       "folder": "08 FM and Phase Modulation",
+       "bytes": 163930,
+       "about": "Odd-harmonic reed-like phase modulation. Index increases."
+      },
+      {
+       "path": "wavetables/08 FM and Phase Modulation/108 FM 1 to 3 Hollow.wav",
+       "name": "108 FM 1 to 3 Hollow",
+       "folder": "08 FM and Phase Modulation",
+       "bytes": 163930,
+       "about": "Threefold sideband spacing creates a hollow spectrum. Index increases."
+      },
+      {
+       "path": "wavetables/08 FM and Phase Modulation/109 FM 1 to 4 Bright.wav",
+       "name": "109 FM 1 to 4 Bright",
+       "folder": "08 FM and Phase Modulation",
+       "bytes": 163930,
+       "about": "Higher ratio produces separated high sidebands. Index increases."
+      },
+      {
+       "path": "wavetables/08 FM and Phase Modulation/110 FM 2 to 1 Octave.wav",
+       "name": "110 FM 2 to 1 Octave",
+       "folder": "08 FM and Phase Modulation",
+       "bytes": 163930,
+       "about": "Octave carrier modulated by fundamental. Index increases."
+      },
+      {
+       "path": "wavetables/08 FM and Phase Modulation/111 FM 2 to 3 Bell.wav",
+       "name": "111 FM 2 to 3 Bell",
+       "folder": "08 FM and Phase Modulation",
+       "bytes": 163930,
+       "about": "Second and third harmonic ratios create metallic sidebands. Index increases."
+      },
+      {
+       "path": "wavetables/08 FM and Phase Modulation/112 FM 3 to 2 Metallic.wav",
+       "name": "112 FM 3 to 2 Metallic",
+       "folder": "08 FM and Phase Modulation",
+       "bytes": 163930,
+       "about": "Third carrier and second modulator generate interleaved sidebands. Index increases."
+      },
+      {
+       "path": "wavetables/08 FM and Phase Modulation/113 FM 3 to 5 Glass.wav",
+       "name": "113 FM 3 to 5 Glass",
+       "folder": "08 FM and Phase Modulation",
+       "bytes": 163930,
+       "about": "Sparse high-ratio phase modulation. Index increases."
+      },
+      {
+       "path": "wavetables/08 FM and Phase Modulation/114 FM 5 to 7 Crystal.wav",
+       "name": "114 FM 5 to 7 Crystal",
+       "folder": "08 FM and Phase Modulation",
+       "bytes": 163930,
+       "about": "High-ratio metallic tone. Index increases."
+      },
+      {
+       "path": "wavetables/08 FM and Phase Modulation/115 FM 1 to 8 Wire.wav",
+       "name": "115 FM 1 to 8 Wire",
+       "folder": "08 FM and Phase Modulation",
+       "bytes": 163930,
+       "about": "Fundamental carries widely spaced bright sidebands. Index increases."
+      },
+      {
+       "path": "wavetables/08 FM and Phase Modulation/116 FM Modulator Phase.wav",
+       "name": "116 FM Modulator Phase",
+       "folder": "08 FM and Phase Modulation",
+       "bytes": 163930,
+       "about": "Fixed index with rotating modulator phase."
+      },
+      {
+       "path": "wavetables/08 FM and Phase Modulation/117 FM Dual Modulators.wav",
+       "name": "117 FM Dual Modulators",
+       "folder": "08 FM and Phase Modulation",
+       "bytes": 262234,
+       "about": "Parallel ratio-two and ratio-five modulators increase."
+      },
+      {
+       "path": "wavetables/08 FM and Phase Modulation/118 FM Nested Operators.wav",
+       "name": "118 FM Nested Operators",
+       "folder": "08 FM and Phase Modulation",
+       "bytes": 262234,
+       "about": "Serial phase modulation with a nested operator."
+      },
+      {
+       "path": "wavetables/08 FM and Phase Modulation/119 FM Feedback Shape.wav",
+       "name": "119 FM Feedback Shape",
+       "folder": "08 FM and Phase Modulation",
+       "bytes": 163930,
+       "about": "Finite cascade approximates feedback-like phase complexity."
+      },
+      {
+       "path": "wavetables/08 FM and Phase Modulation/120 FM Ratio Path.wav",
+       "name": "120 FM Ratio Path",
+       "folder": "08 FM and Phase Modulation",
+       "bytes": 262234,
+       "about": "Crossfade across four integer-ratio FM timbres."
+      },
+      {
+       "path": "wavetables/09 Ring Modulation and Hard Sync/121 Sine Ring Mod 1 x 2.wav",
+       "name": "121 Sine Ring Mod 1 x 2",
+       "folder": "09 Ring Modulation and Hard Sync",
+       "bytes": 98394,
+       "about": "Fundamental multiplied by octave sine."
+      },
+      {
+       "path": "wavetables/09 Ring Modulation and Hard Sync/122 Sine Ring Mod 2 x 3.wav",
+       "name": "122 Sine Ring Mod 2 x 3",
+       "folder": "09 Ring Modulation and Hard Sync",
+       "bytes": 131162,
+       "about": "Two and three harmonic carriers produce sum and difference."
+      },
+      {
+       "path": "wavetables/09 Ring Modulation and Hard Sync/123 Triangle Ring Square.wav",
+       "name": "123 Triangle Ring Square",
+       "folder": "09 Ring Modulation and Hard Sync",
+       "bytes": 131162,
+       "about": "Triangle ring-modulated by three-cycle square."
+      },
+      {
+       "path": "wavetables/09 Ring Modulation and Hard Sync/124 Saw Ring Sine.wav",
+       "name": "124 Saw Ring Sine",
+       "folder": "09 Ring Modulation and Hard Sync",
+       "bytes": 131162,
+       "about": "Saw sidebands from sine ring modulation."
+      },
+      {
+       "path": "wavetables/09 Ring Modulation and Hard Sync/125 Square Ring Triangle.wav",
+       "name": "125 Square Ring Triangle",
+       "folder": "09 Ring Modulation and Hard Sync",
+       "bytes": 131162,
+       "about": "Square multiplied by fifth harmonic triangle."
+      },
+      {
+       "path": "wavetables/09 Ring Modulation and Hard Sync/126 Ring Phase Shift.wav",
+       "name": "126 Ring Phase Shift",
+       "folder": "09 Ring Modulation and Hard Sync",
+       "bytes": 131162,
+       "about": "Modulator phase rotates in a ring-modulated tone."
+      },
+      {
+       "path": "wavetables/09 Ring Modulation and Hard Sync/127 AM Tremolo Inside Cycle.wav",
+       "name": "127 AM Tremolo Inside Cycle",
+       "folder": "09 Ring Modulation and Hard Sync",
+       "bytes": 131162,
+       "about": "Amplitude modulation inside each oscillator period."
+      },
+      {
+       "path": "wavetables/09 Ring Modulation and Hard Sync/128 AM Double Modulation.wav",
+       "name": "128 AM Double Modulation",
+       "folder": "09 Ring Modulation and Hard Sync",
+       "bytes": 163930,
+       "about": "Two amplitude modulation stages."
+      },
+      {
+       "path": "wavetables/09 Ring Modulation and Hard Sync/129 Hard Sync Saw 1 to 8.wav",
+       "name": "129 Hard Sync Saw 1 to 8",
+       "folder": "09 Ring Modulation and Hard Sync",
+       "bytes": 262234,
+       "about": "Saw resets at the master cycle while sync ratio increases."
+      },
+      {
+       "path": "wavetables/09 Ring Modulation and Hard Sync/130 Hard Sync Square 1 to 8.wav",
+       "name": "130 Hard Sync Square 1 to 8",
+       "folder": "09 Ring Modulation and Hard Sync",
+       "bytes": 163930,
+       "about": "Square reset with continuously varying sync ratio."
+      },
+      {
+       "path": "wavetables/09 Ring Modulation and Hard Sync/131 Hard Sync Triangle.wav",
+       "name": "131 Hard Sync Triangle",
+       "folder": "09 Ring Modulation and Hard Sync",
+       "bytes": 163930,
+       "about": "Triangle hard sync to master fundamental period."
+      },
+      {
+       "path": "wavetables/09 Ring Modulation and Hard Sync/132 Hard Sync Sine.wav",
+       "name": "132 Hard Sync Sine",
+       "folder": "09 Ring Modulation and Hard Sync",
+       "bytes": 163930,
+       "about": "Sine reset inside a fixed master cycle."
+      },
+      {
+       "path": "wavetables/09 Ring Modulation and Hard Sync/133 Windowed Sync.wav",
+       "name": "133 Windowed Sync",
+       "folder": "09 Ring Modulation and Hard Sync",
+       "bytes": 163930,
+       "about": "Window reduces hard-reset discontinuity as sync ratio rises."
+      },
+      {
+       "path": "wavetables/09 Ring Modulation and Hard Sync/134 Sync Double Saw.wav",
+       "name": "134 Sync Double Saw",
+       "folder": "09 Ring Modulation and Hard Sync",
+       "bytes": 262234,
+       "about": "Master saw plus synced rising saw."
+      },
+      {
+       "path": "wavetables/09 Ring Modulation and Hard Sync/135 Sync Pulse Width.wav",
+       "name": "135 Sync Pulse Width",
+       "folder": "09 Ring Modulation and Hard Sync",
+       "bytes": 163930,
+       "about": "Sync ratio rises while pulse narrows."
+      },
+      {
+       "path": "wavetables/10 Wavefolding and Waveshaping/136 Sine Folding One to Five.wav",
+       "name": "136 Sine Folding One to Five",
+       "folder": "10 Wavefolding and Waveshaping",
+       "bytes": 262234,
+       "about": "Progressive triangle-style wavefolding of a sine."
+      },
+      {
+       "path": "wavetables/10 Wavefolding and Waveshaping/137 Triangle Fold.wav",
+       "name": "137 Triangle Fold",
+       "folder": "10 Wavefolding and Waveshaping",
+       "bytes": 163930,
+       "about": "Progressive folding of a triangle."
+      },
+      {
+       "path": "wavetables/10 Wavefolding and Waveshaping/138 Saw Fold.wav",
+       "name": "138 Saw Fold",
+       "folder": "10 Wavefolding and Waveshaping",
+       "bytes": 163930,
+       "about": "Folded saw creates repeated edges."
+      },
+      {
+       "path": "wavetables/10 Wavefolding and Waveshaping/139 Sine Soft Clipping.wav",
+       "name": "139 Sine Soft Clipping",
+       "folder": "10 Wavefolding and Waveshaping",
+       "bytes": 98394,
+       "about": "Smooth tanh clipping."
+      },
+      {
+       "path": "wavetables/10 Wavefolding and Waveshaping/140 Sine Hard Clipping.wav",
+       "name": "140 Sine Hard Clipping",
+       "folder": "10 Wavefolding and Waveshaping",
+       "bytes": 131162,
+       "about": "Increasing hard clipping."
+      },
+      {
+       "path": "wavetables/10 Wavefolding and Waveshaping/141 Asymmetric Clip.wav",
+       "name": "141 Asymmetric Clip",
+       "folder": "10 Wavefolding and Waveshaping",
+       "bytes": 131162,
+       "about": "Biased clipping produces even harmonic content."
+      },
+      {
+       "path": "wavetables/10 Wavefolding and Waveshaping/142 Tube Curve.wav",
+       "name": "142 Tube Curve",
+       "folder": "10 Wavefolding and Waveshaping",
+       "bytes": 131162,
+       "about": "Asymmetric soft saturation."
+      },
+      {
+       "path": "wavetables/10 Wavefolding and Waveshaping/143 Cubic Shape.wav",
+       "name": "143 Cubic Shape",
+       "folder": "10 Wavefolding and Waveshaping",
+       "bytes": 131162,
+       "about": "Cubic transfer bends the sine and adds third harmonic."
+      },
+      {
+       "path": "wavetables/10 Wavefolding and Waveshaping/144 Chebyshev Third.wav",
+       "name": "144 Chebyshev Third",
+       "folder": "10 Wavefolding and Waveshaping",
+       "bytes": 131162,
+       "about": "Morph between sine and third-order polynomial."
+      },
+      {
+       "path": "wavetables/10 Wavefolding and Waveshaping/145 Chebyshev Fifth.wav",
+       "name": "145 Chebyshev Fifth",
+       "folder": "10 Wavefolding and Waveshaping",
+       "bytes": 163930,
+       "about": "Morph between sine and fifth-order polynomial."
+      },
+      {
+       "path": "wavetables/10 Wavefolding and Waveshaping/146 Full Wave Rectifier.wav",
+       "name": "146 Full Wave Rectifier",
+       "folder": "10 Wavefolding and Waveshaping",
+       "bytes": 131162,
+       "about": "Sine becomes fully rectified."
+      },
+      {
+       "path": "wavetables/10 Wavefolding and Waveshaping/147 Hard Negative Half Clip.wav",
+       "name": "147 Hard Negative Half Clip",
+       "folder": "10 Wavefolding and Waveshaping",
+       "bytes": 131162,
+       "about": "Negative half-cycle increasingly suppressed."
+      },
+      {
+       "path": "wavetables/10 Wavefolding and Waveshaping/148 Bias Wavefolder.wav",
+       "name": "148 Bias Wavefolder",
+       "folder": "10 Wavefolding and Waveshaping",
+       "bytes": 163930,
+       "about": "Wavefolding offset develops asymmetric shapes."
+      },
+      {
+       "path": "wavetables/10 Wavefolding and Waveshaping/149 Dual Tone Saturation.wav",
+       "name": "149 Dual Tone Saturation",
+       "folder": "10 Wavefolding and Waveshaping",
+       "bytes": 163930,
+       "about": "Third harmonic driven through saturation."
+      },
+      {
+       "path": "wavetables/10 Wavefolding and Waveshaping/150 Sine of Saw.wav",
+       "name": "150 Sine of Saw",
+       "folder": "10 Wavefolding and Waveshaping",
+       "bytes": 163930,
+       "about": "Saw drives a periodic sine transfer at increasing gain."
+      },
+      {
+       "path": "wavetables/11 Digital and Stepped/151 Sine Bit Depth Sweep.wav",
+       "name": "151 Sine Bit Depth Sweep",
+       "folder": "11 Digital and Stepped",
+       "bytes": 131162,
+       "about": "Amplitude quantization from 64 to 2 positive levels."
+      },
+      {
+       "path": "wavetables/11 Digital and Stepped/152 Triangle Bit Depth Sweep.wav",
+       "name": "152 Triangle Bit Depth Sweep",
+       "folder": "11 Digital and Stepped",
+       "bytes": 131162,
+       "about": "Stepped triangle with changing resolution."
+      },
+      {
+       "path": "wavetables/11 Digital and Stepped/153 Saw Bit Depth Sweep.wav",
+       "name": "153 Saw Bit Depth Sweep",
+       "folder": "11 Digital and Stepped",
+       "bytes": 131162,
+       "about": "Saw amplitude quantization."
+      },
+      {
+       "path": "wavetables/11 Digital and Stepped/154 Sample Hold Sine.wav",
+       "name": "154 Sample Hold Sine",
+       "folder": "11 Digital and Stepped",
+       "bytes": 131162,
+       "about": "Sine with increasingly coarse within-cycle sample holds."
+      },
+      {
+       "path": "wavetables/11 Digital and Stepped/155 Sample Hold Saw.wav",
+       "name": "155 Sample Hold Saw",
+       "folder": "11 Digital and Stepped",
+       "bytes": 131162,
+       "about": "Saw rendered as progressively coarser staircase."
+      },
+      {
+       "path": "wavetables/11 Digital and Stepped/156 Four Level Stair.wav",
+       "name": "156 Four Level Stair",
+       "folder": "11 Digital and Stepped",
+       "bytes": 65626,
+       "about": "Four-ish signed amplitude steps, variable ramp symmetry."
+      },
+      {
+       "path": "wavetables/11 Digital and Stepped/157 Digital Pulse Gate.wav",
+       "name": "157 Digital Pulse Gate",
+       "folder": "11 Digital and Stepped",
+       "bytes": 131162,
+       "about": "Multiplicative logic-like square gating."
+      },
+      {
+       "path": "wavetables/11 Digital and Stepped/158 Binary XOR Pulse.wav",
+       "name": "158 Binary XOR Pulse",
+       "folder": "11 Digital and Stepped",
+       "bytes": 163930,
+       "about": "XOR states of fundamental and triple pulsing oscillators."
+      },
+      {
+       "path": "wavetables/11 Digital and Stepped/159 Binary AND Pulse.wav",
+       "name": "159 Binary AND Pulse",
+       "folder": "11 Digital and Stepped",
+       "bytes": 163930,
+       "about": "AND gate creates variable-width pulse groups."
+      },
+      {
+       "path": "wavetables/11 Digital and Stepped/160 Digital Stair Rotation.wav",
+       "name": "160 Digital Stair Rotation",
+       "folder": "11 Digital and Stepped",
+       "bytes": 131162,
+       "about": "Rotating overtone in a quantized waveform."
+      },
+      {
+       "path": "wavetables/11 Digital and Stepped/161 Eight Bit Fold.wav",
+       "name": "161 Eight Bit Fold",
+       "folder": "11 Digital and Stepped",
+       "bytes": 163930,
+       "about": "Quantized wavefolder."
+      },
+      {
+       "path": "wavetables/11 Digital and Stepped/162 Bitcrushed FM.wav",
+       "name": "162 Bitcrushed FM",
+       "folder": "11 Digital and Stepped",
+       "bytes": 163930,
+       "about": "Phase modulation with five signed levels."
+      },
+      {
+       "path": "wavetables/11 Digital and Stepped/163 Pixel Wave.wav",
+       "name": "163 Pixel Wave",
+       "folder": "11 Digital and Stepped",
+       "bytes": 131162,
+       "about": "Stepped basic-wave morph."
+      },
+      {
+       "path": "wavetables/11 Digital and Stepped/164 Digital Pattern Sweep.wav",
+       "name": "164 Digital Pattern Sweep",
+       "folder": "11 Digital and Stepped",
+       "bytes": 163930,
+       "about": "Irregular gate pattern with changing widths and emphasis."
+      },
+      {
+       "path": "wavetables/11 Digital and Stepped/165 Staircase Sync.wav",
+       "name": "165 Staircase Sync",
+       "folder": "11 Digital and Stepped",
+       "bytes": 163930,
+       "about": "Quantized saw hard sync."
+      },
+      {
+       "path": "wavetables/12 Formants and Vocal/166 Vowel Ah to Ee.wav",
+       "name": "166 Vowel Ah to Ee",
+       "folder": "12 Formants and Vocal",
+       "bytes": 262234,
+       "about": "Open to front vowel-like formants."
+      },
+      {
+       "path": "wavetables/12 Formants and Vocal/167 Vowel Oo to Ah.wav",
+       "name": "167 Vowel Oo to Ah",
+       "folder": "12 Formants and Vocal",
+       "bytes": 262234,
+       "about": "Rounded to open vowel-like formants."
+      },
+      {
+       "path": "wavetables/12 Formants and Vocal/168 Vowel Ee to Oo.wav",
+       "name": "168 Vowel Ee to Oo",
+       "folder": "12 Formants and Vocal",
+       "bytes": 262234,
+       "about": "Front vowel to rounded vowel."
+      },
+      {
+       "path": "wavetables/12 Formants and Vocal/169 Vowel Eh to Oh.wav",
+       "name": "169 Vowel Eh to Oh",
+       "folder": "12 Formants and Vocal",
+       "bytes": 196698,
+       "about": "Mid-front to rounded-mid resonance."
+      },
+      {
+       "path": "wavetables/12 Formants and Vocal/170 Nasal Formant.wav",
+       "name": "170 Nasal Formant",
+       "folder": "12 Formants and Vocal",
+       "bytes": 196698,
+       "about": "Narrow nasal resonances."
+      },
+      {
+       "path": "wavetables/12 Formants and Vocal/171 Open Throat.wav",
+       "name": "171 Open Throat",
+       "folder": "12 Formants and Vocal",
+       "bytes": 196698,
+       "about": "Resonances open and spread upward."
+      },
+      {
+       "path": "wavetables/12 Formants and Vocal/172 Talking Filter.wav",
+       "name": "172 Talking Filter",
+       "folder": "12 Formants and Vocal",
+       "bytes": 262234,
+       "about": "Three independently moving formant peaks."
+      },
+      {
+       "path": "wavetables/12 Formants and Vocal/173 Robot Voice.wav",
+       "name": "173 Robot Voice",
+       "folder": "12 Formants and Vocal",
+       "bytes": 196698,
+       "about": "Narrow synthetic vocal resonances."
+      },
+      {
+       "path": "wavetables/12 Formants and Vocal/174 Choir Overtone.wav",
+       "name": "174 Choir Overtone",
+       "folder": "12 Formants and Vocal",
+       "bytes": 196698,
+       "about": "Broader vowel-like resonance for chords."
+      },
+      {
+       "path": "wavetables/12 Formants and Vocal/175 Alien Throat.wav",
+       "name": "175 Alien Throat",
+       "folder": "12 Formants and Vocal",
+       "bytes": 262234,
+       "about": "Crossing exotic resonance bands."
+      },
+      {
+       "path": "wavetables/12 Formants and Vocal/176 Five Vowel Journey.wav",
+       "name": "176 Five Vowel Journey",
+       "folder": "12 Formants and Vocal",
+       "bytes": 524378,
+       "about": "Five approximate vowel spectral shapes in an evolving path; not a recorded voice."
+      },
+      {
+       "path": "wavetables/12 Formants and Vocal/177 Breathy Vowel.wav",
+       "name": "177 Breathy Vowel",
+       "folder": "12 Formants and Vocal",
+       "bytes": 196698,
+       "about": "Formant sweep with a periodic noise-like component."
+      },
+      {
+       "path": "wavetables/12 Formants and Vocal/178 Formant PWM.wav",
+       "name": "178 Formant PWM",
+       "folder": "12 Formants and Vocal",
+       "bytes": 196698,
+       "about": "Changing pulse width through dual formants."
+      },
+      {
+       "path": "wavetables/12 Formants and Vocal/179 Vocal Resonance Width.wav",
+       "name": "179 Vocal Resonance Width",
+       "folder": "12 Formants and Vocal",
+       "bytes": 196698,
+       "about": "Three formants broaden independently."
+      },
+      {
+       "path": "wavetables/12 Formants and Vocal/180 Vocal Phase Shift.wav",
+       "name": "180 Vocal Phase Shift",
+       "folder": "12 Formants and Vocal",
+       "bytes": 196698,
+       "about": "Fixed vocal envelope with moving phase."
+      },
+      {
+       "path": "wavetables/13 Bells and Resonators/181 Bronze Bell.wav",
+       "name": "181 Bronze Bell",
+       "folder": "13 Bells and Resonators",
+       "bytes": 163930,
+       "about": "Sparse low and high resonant partials. Cluster widths change."
+      },
+      {
+       "path": "wavetables/13 Bells and Resonators/182 Glass Chime.wav",
+       "name": "182 Glass Chime",
+       "folder": "13 Bells and Resonators",
+       "bytes": 163930,
+       "about": "Sparse bright high-register partials. Cluster widths change."
+      },
+      {
+       "path": "wavetables/13 Bells and Resonators/183 Tubular Bell.wav",
+       "name": "183 Tubular Bell",
+       "folder": "13 Bells and Resonators",
+       "bytes": 163930,
+       "about": "Ringing midrange harmonic clusters. Cluster widths change."
+      },
+      {
+       "path": "wavetables/13 Bells and Resonators/184 Bowl Resonator.wav",
+       "name": "184 Bowl Resonator",
+       "folder": "13 Bells and Resonators",
+       "bytes": 163930,
+       "about": "Low singing bowl-inspired harmonic clusters. Cluster widths change."
+      },
+      {
+       "path": "wavetables/13 Bells and Resonators/185 Metal Plate.wav",
+       "name": "185 Metal Plate",
+       "folder": "13 Bells and Resonators",
+       "bytes": 163930,
+       "about": "Widely-spaced metallic resonances. Cluster widths change."
+      },
+      {
+       "path": "wavetables/13 Bells and Resonators/186 Wood Block.wav",
+       "name": "186 Wood Block",
+       "folder": "13 Bells and Resonators",
+       "bytes": 131162,
+       "about": "Darker percussive partial clusters. Cluster widths change."
+      },
+      {
+       "path": "wavetables/13 Bells and Resonators/187 Anvil Spectrum.wav",
+       "name": "187 Anvil Spectrum",
+       "folder": "13 Bells and Resonators",
+       "bytes": 163930,
+       "about": "Irregularly spaced bright spectral groups. Cluster widths change."
+      },
+      {
+       "path": "wavetables/13 Bells and Resonators/188 Celesta Harmonics.wav",
+       "name": "188 Celesta Harmonics",
+       "folder": "13 Bells and Resonators",
+       "bytes": 163930,
+       "about": "Gentler upper resonances. Cluster widths change."
+      },
+      {
+       "path": "wavetables/13 Bells and Resonators/189 Quartz Resonance.wav",
+       "name": "189 Quartz Resonance",
+       "folder": "13 Bells and Resonators",
+       "bytes": 163930,
+       "about": "Sparse Fibonacci-derived resonant partials. Cluster widths change."
+      },
+      {
+       "path": "wavetables/13 Bells and Resonators/190 Steel Spring.wav",
+       "name": "190 Steel Spring",
+       "folder": "13 Bells and Resonators",
+       "bytes": 163930,
+       "about": "Increasingly thick harmonic clusters. Cluster widths change."
+      },
+      {
+       "path": "wavetables/13 Bells and Resonators/191 Strike to Ring.wav",
+       "name": "191 Strike to Ring",
+       "folder": "13 Bells and Resonators",
+       "bytes": 262234,
+       "about": "Bright resonant strike mellows to ringing low partials."
+      },
+      {
+       "path": "wavetables/13 Bells and Resonators/192 Metal Resonance Cross.wav",
+       "name": "192 Metal Resonance Cross",
+       "folder": "13 Bells and Resonators",
+       "bytes": 262234,
+       "about": "Three narrow resonances move and cross."
+      },
+      {
+       "path": "wavetables/13 Bells and Resonators/193 Ring Cluster Phase.wav",
+       "name": "193 Ring Cluster Phase",
+       "folder": "13 Bells and Resonators",
+       "bytes": 163930,
+       "about": "Fixed bell-like partials rotate phase."
+      },
+      {
+       "path": "wavetables/13 Bells and Resonators/194 Bright Resonant Sweep.wav",
+       "name": "194 Bright Resonant Sweep",
+       "folder": "13 Bells and Resonators",
+       "bytes": 262234,
+       "about": "Upper metallic resonance moves into a higher range."
+      },
+      {
+       "path": "wavetables/13 Bells and Resonators/195 Bells to Glass.wav",
+       "name": "195 Bells to Glass",
+       "folder": "13 Bells and Resonators",
+       "bytes": 262234,
+       "about": "Three distinct resonator profiles with spreading harmonics."
+      },
+      {
+       "path": "wavetables/14 Acoustic Inspired/196 Pluck Bright to Mellow.wav",
+       "name": "196 Pluck Bright to Mellow",
+       "folder": "14 Acoustic Inspired",
+       "bytes": 163930,
+       "about": "Plucked-string style brightness decay."
+      },
+      {
+       "path": "wavetables/14 Acoustic Inspired/197 Pluck Position Sweep.wav",
+       "name": "197 Pluck Position Sweep",
+       "folder": "14 Acoustic Inspired",
+       "bytes": 163930,
+       "about": "String partials vary with approximate pluck location."
+      },
+      {
+       "path": "wavetables/14 Acoustic Inspired/198 Nylon String.wav",
+       "name": "198 Nylon String",
+       "folder": "14 Acoustic Inspired",
+       "bytes": 163930,
+       "about": "Darker plucked-string spectrum."
+      },
+      {
+       "path": "wavetables/14 Acoustic Inspired/199 Steel String.wav",
+       "name": "199 Steel String",
+       "folder": "14 Acoustic Inspired",
+       "bytes": 163930,
+       "about": "Brighter plucked-string spectrum."
+      },
+      {
+       "path": "wavetables/14 Acoustic Inspired/200 Bowed String.wav",
+       "name": "200 Bowed String",
+       "folder": "14 Acoustic Inspired",
+       "bytes": 163930,
+       "about": "Bowed-spectrum approximation from soft to bright."
+      },
+      {
+       "path": "wavetables/14 Acoustic Inspired/201 Reed Odd Partials.wav",
+       "name": "201 Reed Odd Partials",
+       "folder": "14 Acoustic Inspired",
+       "bytes": 131162,
+       "about": "Clarinet-like odd-partial balance."
+      },
+      {
+       "path": "wavetables/14 Acoustic Inspired/202 Double Reed.wav",
+       "name": "202 Double Reed",
+       "folder": "14 Acoustic Inspired",
+       "bytes": 163930,
+       "about": "Double-reed-like harmonic formants."
+      },
+      {
+       "path": "wavetables/14 Acoustic Inspired/203 Flute Air Edge.wav",
+       "name": "203 Flute Air Edge",
+       "folder": "14 Acoustic Inspired",
+       "bytes": 131162,
+       "about": "Sine-like flute with light periodic airy texture."
+      },
+      {
+       "path": "wavetables/14 Acoustic Inspired/204 Organ Drawbar Octaves.wav",
+       "name": "204 Organ Drawbar Octaves",
+       "folder": "14 Acoustic Inspired",
+       "bytes": 131162,
+       "about": "Octave drawbars gradually added."
+      },
+      {
+       "path": "wavetables/14 Acoustic Inspired/205 Organ Drawbar Mixture.wav",
+       "name": "205 Organ Drawbar Mixture",
+       "folder": "14 Acoustic Inspired",
+       "bytes": 163930,
+       "about": "Integer drawbar mixture changes harmonic balance."
+      },
+      {
+       "path": "wavetables/14 Acoustic Inspired/206 Organ Varying Registration.wav",
+       "name": "206 Organ Varying Registration",
+       "folder": "14 Acoustic Inspired",
+       "bytes": 163930,
+       "about": "Three organ-inspired registrations."
+      },
+      {
+       "path": "wavetables/14 Acoustic Inspired/207 Brass Lip Drive.wav",
+       "name": "207 Brass Lip Drive",
+       "folder": "14 Acoustic Inspired",
+       "bytes": 163930,
+       "about": "Increasing brass-like harmonic drive."
+      },
+      {
+       "path": "wavetables/14 Acoustic Inspired/208 Brass Filter Open.wav",
+       "name": "208 Brass Filter Open",
+       "folder": "14 Acoustic Inspired",
+       "bytes": 163930,
+       "about": "Brass-like resonance opens with intensity."
+      },
+      {
+       "path": "wavetables/14 Acoustic Inspired/209 Harp Spectrum.wav",
+       "name": "209 Harp Spectrum",
+       "folder": "14 Acoustic Inspired",
+       "bytes": 163930,
+       "about": "Plucked harp-like spectral evolution."
+      },
+      {
+       "path": "wavetables/14 Acoustic Inspired/210 Hammered String.wav",
+       "name": "210 Hammered String",
+       "folder": "14 Acoustic Inspired",
+       "bytes": 163930,
+       "about": "Shifting spectral nulls suggest hammer contact."
+      },
+      {
+       "path": "wavetables/15 Pads and Evolving Motion/211 Silk Pad.wav",
+       "name": "211 Silk Pad",
+       "folder": "15 Pads and Evolving Motion",
+       "bytes": 196698,
+       "about": "Gentle harmonic movement and a strong fundamental."
+      },
+      {
+       "path": "wavetables/15 Pads and Evolving Motion/212 Spectral Aurora.wav",
+       "name": "212 Spectral Aurora",
+       "folder": "15 Pads and Evolving Motion",
+       "bytes": 262234,
+       "about": "Broad evolving harmonic coloration and phase."
+      },
+      {
+       "path": "wavetables/15 Pads and Evolving Motion/213 Slow Choir Pad.wav",
+       "name": "213 Slow Choir Pad",
+       "folder": "15 Pads and Evolving Motion",
+       "bytes": 262234,
+       "about": "Slow cycling vowel-like formants."
+      },
+      {
+       "path": "wavetables/15 Pads and Evolving Motion/214 Dream Octaves.wav",
+       "name": "214 Dream Octaves",
+       "folder": "15 Pads and Evolving Motion",
+       "bytes": 163930,
+       "about": "Octave layers exchange strength."
+      },
+      {
+       "path": "wavetables/15 Pads and Evolving Motion/215 Shimmering Harmonic Clouds.wav",
+       "name": "215 Shimmering Harmonic Clouds",
+       "folder": "15 Pads and Evolving Motion",
+       "bytes": 262234,
+       "about": "Moving harmonic cloud with shimmer phase."
+      },
+      {
+       "path": "wavetables/15 Pads and Evolving Motion/216 Floating Triangle Ensemble.wav",
+       "name": "216 Floating Triangle Ensemble",
+       "folder": "15 Pads and Evolving Motion",
+       "bytes": 204890,
+       "about": "Three gently phase-separated triangles."
+      },
+      {
+       "path": "wavetables/15 Pads and Evolving Motion/217 Sine Chord Cloud.wav",
+       "name": "217 Sine Chord Cloud",
+       "folder": "15 Pads and Evolving Motion",
+       "bytes": 196698,
+       "about": "Gentle upper partial phase motion."
+      },
+      {
+       "path": "wavetables/15 Pads and Evolving Motion/218 Dark Glass Pad.wav",
+       "name": "218 Dark Glass Pad",
+       "folder": "15 Pads and Evolving Motion",
+       "bytes": 196698,
+       "about": "Smooth dark glassy resonances."
+      },
+      {
+       "path": "wavetables/15 Pads and Evolving Motion/219 Luminous Veil.wav",
+       "name": "219 Luminous Veil",
+       "folder": "15 Pads and Evolving Motion",
+       "bytes": 262234,
+       "about": "Subtle spectral shimmer gets brighter."
+      },
+      {
+       "path": "wavetables/15 Pads and Evolving Motion/220 Harmonic Breathing.wav",
+       "name": "220 Harmonic Breathing",
+       "folder": "15 Pads and Evolving Motion",
+       "bytes": 270426,
+       "about": "Smooth inhale-exhale brightness motion."
+      },
+      {
+       "path": "wavetables/15 Pads and Evolving Motion/221 Phase Ocean.wav",
+       "name": "221 Phase Ocean",
+       "folder": "15 Pads and Evolving Motion",
+       "bytes": 393306,
+       "about": "Long smooth phase-evolution cycle with fixed spectrum."
+      },
+      {
+       "path": "wavetables/15 Pads and Evolving Motion/222 Glass to Silk.wav",
+       "name": "222 Glass to Silk",
+       "folder": "15 Pads and Evolving Motion",
+       "bytes": 262234,
+       "about": "Sparse chime morphs to a smooth mellow pad."
+      },
+      {
+       "path": "wavetables/15 Pads and Evolving Motion/223 Two Resonance Orbit.wav",
+       "name": "223 Two Resonance Orbit",
+       "folder": "15 Pads and Evolving Motion",
+       "bytes": 262234,
+       "about": "Two harmonic bands orbit through color positions."
+      },
+      {
+       "path": "wavetables/15 Pads and Evolving Motion/224 Soft Wave Journey.wav",
+       "name": "224 Soft Wave Journey",
+       "folder": "15 Pads and Evolving Motion",
+       "bytes": 393306,
+       "about": "Slow rounded analog timbre evolution across five anchors."
+      },
+      {
+       "path": "wavetables/15 Pads and Evolving Motion/225 Harmonic Cross Currents.wav",
+       "name": "225 Harmonic Cross Currents",
+       "folder": "15 Pads and Evolving Motion",
+       "bytes": 262234,
+       "about": "Two moving spectral combs interact."
+      },
+      {
+       "path": "wavetables/16 Noise and Textures/226 Periodic White Noise to Sine.wav",
+       "name": "226 Periodic White Noise to Sine",
+       "folder": "16 Noise and Textures",
+       "bytes": 196698,
+       "about": "Repeatable noise-like cycle morphing to pure sine."
+      },
+      {
+       "path": "wavetables/16 Noise and Textures/227 Pink Harmonic Texture.wav",
+       "name": "227 Pink Harmonic Texture",
+       "folder": "16 Noise and Textures",
+       "bytes": 196698,
+       "about": "Deterministic approximate pink periodic spectrum."
+      },
+      {
+       "path": "wavetables/16 Noise and Textures/228 Brown Harmonic Texture.wav",
+       "name": "228 Brown Harmonic Texture",
+       "folder": "16 Noise and Textures",
+       "bytes": 163930,
+       "about": "Darker noise-like harmonic spectrum."
+      },
+      {
+       "path": "wavetables/16 Noise and Textures/229 Blue Harmonic Texture.wav",
+       "name": "229 Blue Harmonic Texture",
+       "folder": "16 Noise and Textures",
+       "bytes": 196698,
+       "about": "Bright, high-tilted periodic noise-like spectrum."
+      },
+      {
+       "path": "wavetables/16 Noise and Textures/230 Spectral Sand.wav",
+       "name": "230 Spectral Sand",
+       "folder": "16 Noise and Textures",
+       "bytes": 196698,
+       "about": "Crossfade between two seeded rough harmonic textures."
+      },
+      {
+       "path": "wavetables/16 Noise and Textures/231 Noise Lowpass Opening.wav",
+       "name": "231 Noise Lowpass Opening",
+       "folder": "16 Noise and Textures",
+       "bytes": 262234,
+       "about": "Periodic noise texture with opening lowpass."
+      },
+      {
+       "path": "wavetables/16 Noise and Textures/232 Noise Bandpass Scan.wav",
+       "name": "232 Noise Bandpass Scan",
+       "folder": "16 Noise and Textures",
+       "bytes": 262234,
+       "about": "A moving passband scans the noise spectrum."
+      },
+      {
+       "path": "wavetables/16 Noise and Textures/233 Noise Resonant Formant.wav",
+       "name": "233 Noise Resonant Formant",
+       "folder": "16 Noise and Textures",
+       "bytes": 196698,
+       "about": "Two resonant bands color periodic noise."
+      },
+      {
+       "path": "wavetables/16 Noise and Textures/234 Sine with Grain.wav",
+       "name": "234 Sine with Grain",
+       "folder": "16 Noise and Textures",
+       "bytes": 131162,
+       "about": "Sine gradually gains a grainy upper spectrum."
+      },
+      {
+       "path": "wavetables/16 Noise and Textures/235 Saw with Dust.wav",
+       "name": "235 Saw with Dust",
+       "folder": "16 Noise and Textures",
+       "bytes": 163930,
+       "about": "Sawtooth gains a bright irregular texture."
+      },
+      {
+       "path": "wavetables/16 Noise and Textures/236 Dusty Pulse.wav",
+       "name": "236 Dusty Pulse",
+       "folder": "16 Noise and Textures",
+       "bytes": 163930,
+       "about": "Narrowing pulse blended with periodic dust."
+      },
+      {
+       "path": "wavetables/16 Noise and Textures/237 Noise Comb.wav",
+       "name": "237 Noise Comb",
+       "folder": "16 Noise and Textures",
+       "bytes": 262234,
+       "about": "Moving comb over an irregular harmonic field."
+      },
+      {
+       "path": "wavetables/16 Noise and Textures/238 Glitched Harmonic Phases.wav",
+       "name": "238 Glitched Harmonic Phases",
+       "folder": "16 Noise and Textures",
+       "bytes": 262234,
+       "about": "Phase scrambling moves from coherent to irregular."
+      },
+      {
+       "path": "wavetables/16 Noise and Textures/239 Spectral Flicker.wav",
+       "name": "239 Spectral Flicker",
+       "folder": "16 Noise and Textures",
+       "bytes": 262234,
+       "about": "Rapidly varying sparse spectral emphasis."
+      },
+      {
+       "path": "wavetables/16 Noise and Textures/240 Noise Fracture Morph.wav",
+       "name": "240 Noise Fracture Morph",
+       "folder": "16 Noise and Textures",
+       "bytes": 393306,
+       "about": "Three different periodic stochastic fields resolve to sine."
+      },
+      {
+       "path": "wavetables/17 Experimental Geometry/241 Gaussian Pulse Width.wav",
+       "name": "241 Gaussian Pulse Width",
+       "folder": "17 Experimental Geometry",
+       "bytes": 131162,
+       "about": "A smooth isolated pulse widens across the waveform."
+      },
+      {
+       "path": "wavetables/17 Experimental Geometry/242 Two Gaussian Pulses.wav",
+       "name": "242 Two Gaussian Pulses",
+       "folder": "17 Experimental Geometry",
+       "bytes": 196698,
+       "about": "Two smooth pulses gradually separate."
+      },
+      {
+       "path": "wavetables/17 Experimental Geometry/243 Sinc Ringing.wav",
+       "name": "243 Sinc Ringing",
+       "folder": "17 Experimental Geometry",
+       "bytes": 196698,
+       "about": "Symmetric sinc waveform develops higher-frequency ringing."
+      },
+      {
+       "path": "wavetables/17 Experimental Geometry/244 Exponential Burst.wav",
+       "name": "244 Exponential Burst",
+       "folder": "17 Experimental Geometry",
+       "bytes": 196698,
+       "about": "Periodic reset of a damped oscillatory burst."
+      },
+      {
+       "path": "wavetables/17 Experimental Geometry/245 Chirped Sinusoid.wav",
+       "name": "245 Chirped Sinusoid",
+       "folder": "17 Experimental Geometry",
+       "bytes": 262234,
+       "about": "Windowed intra-cycle frequency chirp."
+      },
+      {
+       "path": "wavetables/17 Experimental Geometry/246 Logarithmic Phase Sweep.wav",
+       "name": "246 Logarithmic Phase Sweep",
+       "folder": "17 Experimental Geometry",
+       "bytes": 196698,
+       "about": "Phase traverses a progressively more logarithmic trajectory."
+      },
+      {
+       "path": "wavetables/17 Experimental Geometry/247 Cubic Phase Oscillator.wav",
+       "name": "247 Cubic Phase Oscillator",
+       "folder": "17 Experimental Geometry",
+       "bytes": 196698,
+       "about": "Linear phase becomes cubic acceleration."
+      },
+      {
+       "path": "wavetables/17 Experimental Geometry/248 Spiral Harmonics.wav",
+       "name": "248 Spiral Harmonics",
+       "folder": "17 Experimental Geometry",
+       "bytes": 196698,
+       "about": "Log-frequency spiral bands rotate."
+      },
+      {
+       "path": "wavetables/17 Experimental Geometry/249 Bessel Phase Shape.wav",
+       "name": "249 Bessel Phase Shape",
+       "folder": "17 Experimental Geometry",
+       "bytes": 196698,
+       "about": "Interleaved multi-ratio phase distortion."
+      },
+      {
+       "path": "wavetables/17 Experimental Geometry/250 Periodic Fractal Octaves.wav",
+       "name": "250 Periodic Fractal Octaves",
+       "folder": "17 Experimental Geometry",
+       "bytes": 196698,
+       "about": "Nine octave-spaced harmonics with growing fractal-like detail."
+      },
+      {
+       "path": "wavetables/18 Extended Morph Journeys/251 Analog to FM Morph Journey.wav",
+       "name": "251 Analog to FM Morph Journey",
+       "folder": "18 Extended Morph Journeys",
+       "bytes": 524378,
+       "about": "Extended eight-anchor journey across basic, PWM, folding and FM timbres."
+      },
+      {
+       "path": "wavetables/18 Extended Morph Journeys/252 Variable Pulse Architecture.wav",
+       "name": "252 Variable Pulse Architecture",
+       "folder": "18 Extended Morph Journeys",
+       "bytes": 524378,
+       "about": "Pulse architectures evolve from square to alternating pulse clusters and a narrow pulse."
+      },
+      {
+       "path": "wavetables/18 Extended Morph Journeys/253 Spectral Prism.wav",
+       "name": "253 Spectral Prism",
+       "folder": "18 Extended Morph Journeys",
+       "bytes": 524378,
+       "about": "Extended multi-comb spectral and phase traversal."
+      },
+      {
+       "path": "wavetables/18 Extended Morph Journeys/254 Resonant Vowel Nebula.wav",
+       "name": "254 Resonant Vowel Nebula",
+       "folder": "18 Extended Morph Journeys",
+       "bytes": 393306,
+       "about": "Moving vocal coloration with subtle noise-like shimmer."
+      },
+      {
+       "path": "wavetables/18 Extended Morph Journeys/255 Analog to Digital Evolution.wav",
+       "name": "255 Analog to Digital Evolution",
+       "folder": "18 Extended Morph Journeys",
+       "bytes": 524378,
+       "about": "Long path through classic analog, folded, FM, digital stepped and periodic-noise timbres."
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
