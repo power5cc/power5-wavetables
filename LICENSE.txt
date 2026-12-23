@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 dstein-art
+Copyright (c) 2026 Creative Coding Company, LLC
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,8 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+Creation note (informational; not an additional license condition):
+This collection of 255 original multi-frame wavetables and associated
+documentation was created for the Power5.cc product using ChatGPT.
+The MIT License applies to the collection to the extent applicable rights exist.
